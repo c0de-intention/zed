@@ -142,6 +142,10 @@ struct Args {
     /// When directories are provided, recurses into them and shows all changed files in a single multi-diff view.
     #[arg(long, action = clap::ArgAction::Append, num_args = 2, value_names = ["OLD_PATH", "NEW_PATH"], value_hint = clap::ValueHint::AnyPath)]
     diff: Vec<String>,
+    //wip
+    /// File path to branch-diff.
+    #[arg(long, action = clap::ArgAction::Append, num_args = 1, value_names = ["FILE_PATH"], value_hint = clap::ValueHint::FilePath)]
+    branch_diff: Vec<String>,
     /// Generate shell completions for Zed
     #[arg(long, value_names = ["SHELL"])]
     completions: Option<Shell>,
